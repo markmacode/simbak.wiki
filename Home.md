@@ -142,7 +142,7 @@ $ simbak -s "/home/projects/my_project/" "/home/docs/important.txt" \
 # Backup agents
 
 Backup agents are what actually perform and coordinate backups. They should be
-used instead of the standard `simbak.backup` function isn't enough for your use
+used instead of the standard `simbak.backup` function, if that function isn't enough for your use
 case, although keep in mind that the `simback.backup` function uses the
 `NormalAgent` to perform its backup. Here's the current list of agents.
 
@@ -175,7 +175,7 @@ upon initialization of the the agent object.
 
 ## Normal agent
 
-This agent is the most basic agent you can use. It is essentailly used to get
+This agent is the most basic agent you can use. It is essentially used to get
 sources and put them in a `tar.gz` backup file, and it will distribute that
 backup file to each of the specified destinations.
 
